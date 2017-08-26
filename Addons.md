@@ -24,7 +24,7 @@ Once you have you sequence VSE project ready and saved to a file you have to con
 
 [[https://github.com/elmopl/ktba_wiki/blob/master/select_preset.png|alt=preset]]
 
-Then select output directory and movie format (image output formats could also work, but I haven't tested).
+Then select output directory and movie format.
 
 [[https://github.com/elmopl/ktba_wiki/blob/master/select_format_and_output.png|alt=preset]]
 
