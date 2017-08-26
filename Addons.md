@@ -22,3 +22,40 @@ However having more chunks can have few advantages:
 
 Once you have you sequence VSE project ready and saved to a file you have to configure the output.
 
+[[https://github.com/elmopl/ktba_wiki/blob/master/select_preset.png|alt=preset]]
+
+Then select output directory and movie format (image output formats could also work, but I haven't tested).
+
+[[https://github.com/elmopl/ktba_wiki/blob/master/select_format_and_output.png|alt=preset]]
+
+Once that's done press `space` on Sequence timeline and search for "Parallel Render".
+
+[[https://github.com/elmopl/ktba_wiki/blob/master/select_parallel_render.png|alt=preset]]
+
+Next step is to configure your render setup:
+
+[[https://github.com/elmopl/ktba_wiki/blob/master/config_window.png|alt=preset]]
+
+As described in above section you have two specify:
+
+ - Number of instances of Blender that will be working in parallel (exceeding number of your cores most likely doesn't make sense, going below does if you want to work on you computer while render is in progress).
+
+ - Number or length of sections to be rendered at once.
+   If you specify number of sections your sequence will be evenly split.
+   If select "Fixed" there will be as many sections as are needed to cover you sequence that are of length at least "Number of frames".
+
+ - Whether you want the renders to overwrite matching section files in output directory or not (i.e. if something crashed and you want to continue deselect this option and all already rendered strips will not be touched)
+
+Once you've configured all of this you can click on "OK" and track the progress in status bar at the top:
+
+[[https://github.com/elmopl/ktba_wiki/blob/master/progress.png|alt=preset]]
+
+And once everything has completed you should see your strips in the output directory:
+
+
+[[https://github.com/elmopl/ktba_wiki/blob/master/results.png|alt=preset]]
+
+
+
+
+
