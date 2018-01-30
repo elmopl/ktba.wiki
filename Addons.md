@@ -71,7 +71,8 @@ And once everything has completed you should see your strips in the output direc
 
 [[https://github.com/elmopl/ktba_wiki/blob/master/results.png|alt=preset]]
 
-
+Above is a view with "concatenate" disabled.
+If "concatenate" is enabled you will only get one file with complete video.
 
 
 
