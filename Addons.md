@@ -18,6 +18,15 @@ However having more chunks can have few advantages:
 
  - If one section of video is particularly CPU intensive all instances of Blender might finish long time before the one that was unlucky to get the complex part. Having multiple chunks for that sections dynamically allocates new section to idling Blender instances.
 
+## Configuration
+
+In `File` -> `User Preferences` -> `VSE Parallel Render` you can configure default values.
+
+[[https://github.com/elmopl/ktba_wiki/blob/master/user_preferences.png|alt=preset]]
+
+FFmpeg executable path can be left empty, however this will disable ability to concatenate produced files into one.
+You can get that binary from https://www.ffmpeg.org/ or use any other means to install it (Linux distributions will have it in their package managers).
+
 ## Usage
 
 Once you have you sequence VSE project ready and saved to a file you have to configure the output.
@@ -46,12 +55,19 @@ As described in above section you have two specify:
 
  - Whether you want the renders to overwrite matching section files in output directory or not (i.e. if something crashed and you want to continue deselect this option and all already rendered strips will not be touched)
 
+ - Whether you want to automatically produce mixed down soundtrack (especially useful if you are concatenating output too)
+
+ - Whether you want to concatenate output files into one file.
+   If mixdown is enabled it will also include sound.
+   Please note that upon successful concatenation all segment files and mixdown file will be removed.
+
+   See [Configuration](#configuration) on how to get this option enabled (you need to configure FFmpeg executable path)
+
 Once you've configured all of this you can click on "OK" and track the progress in status bar at the top:
 
 [[https://github.com/elmopl/ktba_wiki/blob/master/progress.png|alt=preset]]
 
 And once everything has completed you should see your strips in the output directory:
-
 
 [[https://github.com/elmopl/ktba_wiki/blob/master/results.png|alt=preset]]
 
