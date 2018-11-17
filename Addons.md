@@ -33,17 +33,17 @@ Once you have you sequence VSE project ready and saved to a file you have to con
 
 [[https://github.com/elmopl/ktba_wiki/blob/master/select_preset.png|alt=preset]]
 
-Then select output directory and movie format.
+Then select output directory, movie format, and configure parallel rende roptions.
 
 [[https://github.com/elmopl/ktba_wiki/blob/master/select_format_and_output.png|alt=preset]]
 
-Once that's done press `space` on Sequence timeline and search for "Parallel Render".
+Once that's done press `space` on Sequence timeline and search for "Parallel Render"
 
 [[https://github.com/elmopl/ktba_wiki/blob/master/select_parallel_render.png|alt=preset]]
 
-Next step is to configure your render setup:
+or select "parallel render" from "Render" menu:
 
-[[https://github.com/elmopl/ktba_wiki/blob/master/config_window.png|alt=preset]]
+[[https://github.com/elmopl/ktba_wiki/blob/master/parallel_render_menu.png|alt=preset]]
 
 As described in above section you have two specify:
 
